@@ -1,0 +1,2 @@
+## Introduction 
+The scheduler is a dynamic always-on system which takes the current set of user observables flagged for inclusion in a schedule and and distributes the tasks over the available hardware according to hardware constrinats, dependencies and suitability 
