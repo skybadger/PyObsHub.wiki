@@ -1,7 +1,8 @@
 ## Introduction 
-this page cpatures the significant use cases that the system nbeeds to be able to handle, starting from something rather simple to something quite complex and split by functionality avao;anb;e to each user role. 
+this page captures the significant use cases that the system needs to be able to handle, starting from something rather simple to something quite complex and split by functionality available to each user role. 
 
 **I want to be able to ** 
+
 persistently define my own hardware on the system using a default imaging configuration
 
 add multiple sets of hardware for my site on the system using a default imaging configuration 
