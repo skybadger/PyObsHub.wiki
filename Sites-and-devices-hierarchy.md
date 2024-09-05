@@ -1,9 +1,9 @@
-##Introduction 
+# Introduction 
 This application uses a set of objcets to represent the devices and instruments that astronomers build into systems and ultimately into networks of observing resources. 
 the intent is to recognse that some objects are almost mandatory as a relation to another object - e.g. a telescope OTA alsmost always has a dew heater and a focuser but an observatory may have a flat field device as well as an individual OTA. 
 So there is a degree of default hierarchy about the relationships but also the ability to add in devices as objects at any level. 
 
-##Objects 
+## Objects 
 * Sites are the geographic locations where services are provided from 
 * Stations are pools of resource within a site. For exa mple a station may have three sites in its boundary, each site supports 2 stations 
 Each station comprises an observatory building and an external, naked mount point. 
